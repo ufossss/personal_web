@@ -69,6 +69,7 @@ a:hover {
 .nav,
 .hero-actions,
 .profile-links,
+.header-actions,
 .site-footer {
   display: flex;
   align-items: center;
@@ -98,6 +99,7 @@ a:hover {
 }
 
 .theme-toggle,
+.language-toggle,
 .button {
   border: 1px solid var(--line);
   border-radius: 8px;
@@ -105,10 +107,20 @@ a:hover {
   font: inherit;
 }
 
-.theme-toggle {
+.header-actions {
+  gap: 10px;
+}
+
+.theme-toggle,
+.language-toggle {
   padding: 8px 12px;
   background: var(--surface);
   color: var(--text);
+}
+
+.language-toggle {
+  min-width: 70px;
+  font-weight: 800;
 }
 
 .section,

@@ -14,41 +14,44 @@
     <header class="site-header">
       <a class="brand" href="#top" aria-label="Back to top">
         <span class="brand-mark">XZ</span>
-        <span>Xuxiang Zhang</span>
+        <span data-i18n="brandName">Xuxiang Zhang</span>
       </a>
       <nav class="nav" aria-label="Primary navigation">
-        <a href="#research">Research</a>
-        <a href="#publications">Publications</a>
-        <a href="#projects">Projects</a>
-        <a href="#experience">Experience</a>
-        <a href="#contact">Contact</a>
+        <a href="#research" data-i18n="navResearch">Research</a>
+        <a href="#publications" data-i18n="navPublications">Publications</a>
+        <a href="#projects" data-i18n="navProjects">Projects</a>
+        <a href="#experience" data-i18n="navExperience">Experience</a>
+        <a href="#contact" data-i18n="navContact">Contact</a>
       </nav>
-      <button class="theme-toggle" type="button" aria-label="Toggle dark mode">Dark</button>
+      <div class="header-actions">
+        <button class="language-toggle" type="button" aria-label="Switch language">中文</button>
+        <button class="theme-toggle" type="button" aria-label="Toggle dark mode">Dark</button>
+      </div>
     </header>
 
     <main id="top">
       <section class="hero section-band">
         <div class="hero-inner">
           <div class="hero-copy">
-            <p class="eyebrow">Computational Imaging · Computational Photonics · Physics-ML Co-design</p>
-            <h1>Building faster and more accurate computational imaging and photonics systems with physics and machine learning.</h1>
-            <p class="lead">
+            <p class="eyebrow" data-i18n="heroEyebrow">Computational Imaging · Computational Photonics · Physics-ML Co-design</p>
+            <h1 data-i18n="heroTitle">Building faster and more accurate computational imaging and photonics systems with physics and machine learning.</h1>
+            <p class="lead" data-i18n="heroLead">
               I am a M.Eng. student at ShanghaiTech University working on computational imaging,
               inverse problems, few-shot learning, and computational photonics. My recent work focuses
               on high-accuracy eigenmode computation, optical neural networks, and miniature computational spectrometers.
             </p>
             <div class="hero-actions">
-              <a class="button primary" href="#publications">View Publications</a>
-              <a class="button secondary" href="#contact">Get in Touch</a>
+              <a class="button primary" href="#publications" data-i18n="viewPublications">View Publications</a>
+              <a class="button secondary" href="#contact" data-i18n="getInTouch">Get in Touch</a>
             </div>
           </div>
           <aside class="profile-panel" aria-label="Profile summary">
             <img class="portrait-photo" src="fig/my_image.jpg" alt="Portrait of Xuxiang Zhang">
             <div>
-              <h2>Xuxiang Zhang</h2>
-              <p class="native-name">张栩翔</p>
-              <p>Master's student, Electronic Information</p>
-              <p>ShanghaiTech University, Shanghai</p>
+              <h2 data-i18n="profileName">Xuxiang Zhang</h2>
+              <p class="native-name" data-i18n="nativeName">张栩翔</p>
+              <p data-i18n="profileRole">Master's student, Electronic Information</p>
+              <p data-i18n="profileSchool">ShanghaiTech University, Shanghai</p>
             </div>
             <div class="profile-links">
               <a href="https://orcid.org/0009-0005-5991-2666" target="_blank" rel="noreferrer">ORCID: 0009-0005-5991-2666</a>
@@ -61,44 +64,44 @@
 
       <section id="research" class="section">
         <div class="section-heading">
-          <p class="eyebrow">Research Interests</p>
-          <h2>Research Interests</h2>
+          <p class="eyebrow" data-i18n="researchEyebrow">Research Interests</p>
+          <h2 data-i18n="researchTitle">Research Interests</h2>
         </div>
         <div class="pill-grid">
-          <span>Computational Imaging</span>
-          <span>Few-shot Learning</span>
-          <span>Computational Photonics</span>
-          <span>Physics-ML Co-design</span>
-          <span>Inverse Problems</span>
-          <span>Numerical Optimization</span>
+          <span data-i18n="interest1">Computational Imaging</span>
+          <span data-i18n="interest2">Few-shot Learning</span>
+          <span data-i18n="interest3">Computational Photonics</span>
+          <span data-i18n="interest4">Physics-ML Co-design</span>
+          <span data-i18n="interest5">Inverse Problems</span>
+          <span data-i18n="interest6">Numerical Optimization</span>
         </div>
       </section>
 
       <section class="section education">
         <div class="section-heading">
-          <p class="eyebrow">Education</p>
-          <h2>Education</h2>
+          <p class="eyebrow" data-i18n="educationEyebrow">Education</p>
+          <h2 data-i18n="educationTitle">Education</h2>
         </div>
         <div class="timeline">
           <article>
-            <div class="time">2023.09 - Present</div>
-            <h3>ShanghaiTech University</h3>
-            <p>M.Eng. in Electronic Information, GPA 3.56/4.0</p>
-            <p>Selected coursework: Deep Learning Engineering Practice, Applied Numerical Computing, AI for Science and Engineering.</p>
+            <div class="time" data-i18n="masterTime">2023.09 - Present</div>
+            <h3 data-i18n="masterSchool">ShanghaiTech University</h3>
+            <p data-i18n="masterDegree">M.Eng. in Electronic Information, GPA 3.56/4.0</p>
+            <p data-i18n="masterCourses">Selected coursework: Deep Learning Engineering Practice, Applied Numerical Computing, AI for Science and Engineering.</p>
           </article>
           <article>
-            <div class="time">2019.09 - 2023.07</div>
-            <h3>South China University of Technology</h3>
-            <p>B.Eng. in Intelligent Science and Technology, GPA 3.67/4.0</p>
-            <p>Selected coursework: Machine Learning, Optimization Theory and Methods, Robotics, Digital Image Processing.</p>
+            <div class="time" data-i18n="bachelorTime">2019.09 - 2023.07</div>
+            <h3 data-i18n="bachelorSchool">South China University of Technology</h3>
+            <p data-i18n="bachelorDegree">B.Eng. in Intelligent Science and Technology, GPA 3.67/4.0</p>
+            <p data-i18n="bachelorCourses">Selected coursework: Machine Learning, Optimization Theory and Methods, Robotics, Digital Image Processing.</p>
           </article>
         </div>
       </section>
 
       <section id="publications" class="section section-band">
         <div class="section-heading">
-          <p class="eyebrow">Publications & Patent</p>
-          <h2>Selected Works</h2>
+          <p class="eyebrow" data-i18n="worksEyebrow">Publications & Patent</p>
+          <h2 data-i18n="worksTitle">Selected Works</h2>
         </div>
         <div class="publication-list">
           <article class="publication-card featured">
@@ -106,16 +109,13 @@
               <img src="fig/paper1.png" alt="Eigenmode computation workflow and benchmark results for slab waveguides">
             </figure>
             <div class="work-content">
-              <div class="meta">Optics Express · First Author · 2025</div>
-              <h3>High-accuracy eigenmode computation in slab waveguides with arbitrary material profiles: a transfer matrix approach</h3>
-              <p>
-                Developed a local high-order transfer-matrix eigenmode solver with PML for arbitrary slab profiles,
-                covering guided, leaky, and Berenger modes.
-              </p>
-              <p class="result">Matched FDM accuracy with runtime under 5% of FDM in benchmark cases.</p>
+              <div class="meta" data-i18n="paper1Meta">Optics Express · First Author · 2025</div>
+              <h3 data-i18n="paper1Title">High-accuracy eigenmode computation in slab waveguides with arbitrary material profiles: a transfer matrix approach</h3>
+              <p data-i18n="paper1Desc">Developed a local high-order transfer-matrix eigenmode solver with PML for arbitrary slab profiles, covering guided, leaky, and Berenger modes.</p>
+              <p class="result" data-i18n="paper1Result">Matched FDM accuracy with runtime under 5% of FDM in benchmark cases.</p>
               <div class="publication-links">
-                <a href="https://doi.org/10.1364/OE.576647" target="_blank" rel="noreferrer">Paper</a>
-                <a href="https://opg.optica.org/oe/abstract.cfm?doi=10.1364/OE.576647" target="_blank" rel="noreferrer">Optica Page</a>
+                <a href="https://doi.org/10.1364/OE.576647" target="_blank" rel="noreferrer" data-i18n="paperLink">Paper</a>
+                <a href="https://opg.optica.org/oe/abstract.cfm?doi=10.1364/OE.576647" target="_blank" rel="noreferrer" data-i18n="opticaPage">Optica Page</a>
               </div>
             </div>
           </article>
@@ -124,16 +124,13 @@
               <img src="fig/paper2.jpg" alt="Nonlinear uni-traveling-hole photodiode concept for optical neural networks">
             </figure>
             <div class="work-content">
-              <div class="meta">IOPscience · Published · Co-first Author</div>
-              <h3>Nonlinear Uni-Traveling-Hole Photodiode for Optical Neural Network</h3>
-              <p>
-                Modeled UTH photodiode P-I response as a trainable nonlinear activation and integrated it into
-                a hybrid optical neural network pipeline.
-              </p>
-              <p class="result">Achieved 98.4% MNIST and 89.0% Fashion-MNIST accuracy with low-power opto-electronic activation.</p>
+              <div class="meta" data-i18n="paper2Meta">IOPscience · Published · Co-first Author</div>
+              <h3 data-i18n="paper2Title">Nonlinear Uni-Traveling-Hole Photodiode for Optical Neural Network</h3>
+              <p data-i18n="paper2Desc">Modeled UTH photodiode P-I response as a trainable nonlinear activation and integrated it into a hybrid optical neural network pipeline.</p>
+              <p class="result" data-i18n="paper2Result">Achieved 98.4% MNIST and 89.0% Fashion-MNIST accuracy with low-power opto-electronic activation.</p>
               <div class="publication-links">
-                <a href="https://doi.org/10.1088/1361-6641/ae4b61" target="_blank" rel="noreferrer">Paper</a>
-                <a href="https://iopscience.iop.org/article/10.1088/1361-6641/ae4b61" target="_blank" rel="noreferrer">IOPscience Page</a>
+                <a href="https://doi.org/10.1088/1361-6641/ae4b61" target="_blank" rel="noreferrer" data-i18n="paperLink">Paper</a>
+                <a href="https://iopscience.iop.org/article/10.1088/1361-6641/ae4b61" target="_blank" rel="noreferrer" data-i18n="iopPage">IOPscience Page</a>
               </div>
             </div>
           </article>
@@ -142,14 +139,12 @@
               <img src="fig/patent1.png" alt="Patent document preview for multilayer slab waveguide mode processing">
             </figure>
             <div class="work-content">
-              <div class="meta">Patent · Substantive Examination · 2025</div>
-              <h3>多层平板波导模式的处理方法、装置、设备、介质及程序</h3>
-              <p>
-                Built a TMM + PML boundary + complex-root correction method for multilayer slab waveguide mode extraction.
-              </p>
-              <p class="result">Application No. 202510447455.6.</p>
+              <div class="meta" data-i18n="patentMeta">Patent · Substantive Examination · 2025</div>
+              <h3 data-i18n="patentTitle">多层平板波导模式的处理方法、装置、设备、介质及程序</h3>
+              <p data-i18n="patentDesc">Built a TMM + PML boundary + complex-root correction method for multilayer slab waveguide mode extraction.</p>
+              <p class="result" data-i18n="patentResult">Application No. 202510447455.6.</p>
               <div class="publication-links">
-                <a href="http://epub.cnipa.gov.cn/Sw/SwDetail" target="_blank" rel="noreferrer">CNIPA Page</a>
+                <a href="http://epub.cnipa.gov.cn/Sw/SwDetail" target="_blank" rel="noreferrer" data-i18n="cnipaPage">CNIPA Page</a>
               </div>
             </div>
           </article>
@@ -158,38 +153,32 @@
 
       <section id="projects" class="section">
         <div class="section-heading">
-          <p class="eyebrow">Research Projects</p>
-          <h2>Research Projects</h2>
+          <p class="eyebrow" data-i18n="projectsEyebrow">Research Projects</p>
+          <h2 data-i18n="projectsTitle">Research Projects</h2>
         </div>
         <div class="project-grid">
           <article>
-            <h3>Miniature Computational Spectrometer</h3>
-            <p>
-              Built a PD-array testing and calibration system, constructed the responsivity matrix,
-              and developed an ultra-fast OMP-like solver with metric learning for spectral reconstruction.
-            </p>
+            <h3 data-i18n="project1Title">Miniature Computational Spectrometer</h3>
+            <p data-i18n="project1Desc">Built a PD-array testing and calibration system, constructed the responsivity matrix, and developed an ultra-fast OMP-like solver with metric learning for spectral reconstruction.</p>
             <ul>
-              <li>VIS & NIR spectral reconstruction</li>
-              <li>64 x 64 pixel unit real-time reconstruction at over 30 FPS</li>
-              <li>Manuscript in preparation</li>
+              <li data-i18n="project1Item1">VIS & NIR spectral reconstruction</li>
+              <li data-i18n="project1Item2">64 x 64 pixel unit real-time reconstruction at over 30 FPS</li>
+              <li data-i18n="project1Item3">Manuscript in preparation</li>
             </ul>
             <div class="publication-links">
-              <span>Public link pending manuscript release</span>
+              <span data-i18n="pendingManuscript">Public link pending manuscript release</span>
             </div>
           </article>
           <article>
-            <h3>Few-shot Learning & Cross-task Transfer</h3>
-            <p>
-              Proposed a ViT-based 5-way 1-shot classification method using Brownian distance covariance,
-              then transferred the metric-learning framework to XFEL SPI and geolocation estimation.
-            </p>
+            <h3 data-i18n="project2Title">Few-shot Learning & Cross-task Transfer</h3>
+            <p data-i18n="project2Desc">Proposed a ViT-based 5-way 1-shot classification method using Brownian distance covariance, then transferred the metric-learning framework to XFEL SPI and geolocation estimation.</p>
             <ul>
-              <li>Mini-ImageNet +4.28%, CIFAR-10 +4.32%</li>
-              <li>XFEL SPI 5-shot accuracy 0.892</li>
-              <li>Geolocation estimation up to 260 FPS</li>
+              <li data-i18n="project2Item1">Mini-ImageNet +4.28%, CIFAR-10 +4.32%</li>
+              <li data-i18n="project2Item2">XFEL SPI 5-shot accuracy 0.892</li>
+              <li data-i18n="project2Item3">Geolocation estimation up to 260 FPS</li>
             </ul>
             <div class="publication-links">
-              <span>Public link pending</span>
+              <span data-i18n="pendingLink">Public link pending</span>
             </div>
           </article>
         </div>
@@ -198,24 +187,24 @@
       <section id="experience" class="section split-section">
         <div>
           <div class="section-heading">
-            <p class="eyebrow">Experience</p>
-            <h2>Experience & Skills</h2>
+            <p class="eyebrow" data-i18n="experienceEyebrow">Experience</p>
+            <h2 data-i18n="experienceTitle">Experience & Skills</h2>
           </div>
           <div class="timeline compact">
             <article>
-              <div class="time">2024.07 - Present</div>
-              <h3>Algorithm Engineer Intern, Shanghai Max-Optics Co., Ltd.</h3>
-              <p>Benchmarked 1D-FDE mode solvers and achieved 2.87x speedup in multilayer waveguide mode computation.</p>
+              <div class="time" data-i18n="internTime">2024.07 - Present</div>
+              <h3 data-i18n="internTitle">Algorithm Engineer Intern, Shanghai Max-Optics Co., Ltd.</h3>
+              <p data-i18n="internDesc">Benchmarked 1D-FDE mode solvers and achieved 2.87x speedup in multilayer waveguide mode computation.</p>
             </article>
             <article>
-              <div class="time">2020.03 - 2021.12</div>
-              <h3>President, SCUT Choir</h3>
-              <p>Led rehearsal planning, team coordination, performances, and internal operations.</p>
+              <div class="time" data-i18n="choirTime">2020.03 - 2021.12</div>
+              <h3 data-i18n="choirTitle">President, SCUT Choir</h3>
+              <p data-i18n="choirDesc">Led rehearsal planning, team coordination, performances, and internal operations.</p>
             </article>
           </div>
         </div>
         <div class="skills-box">
-          <h3>Skills</h3>
+          <h3 data-i18n="skillsTitle">Skills</h3>
           <div class="skill-group">
             <span>C++</span>
             <span>Python</span>
@@ -224,47 +213,44 @@
             <span>OpenCV</span>
             <span>TMM</span>
             <span>PML</span>
-            <span>Metric Learning</span>
-            <span>Scientific Computing</span>
+            <span data-i18n="skillMetric">Metric Learning</span>
+            <span data-i18n="skillScientific">Scientific Computing</span>
           </div>
         </div>
       </section>
 
       <section class="section honors">
         <div class="section-heading">
-          <p class="eyebrow">Honors</p>
-          <h2>Honors & Awards</h2>
+          <p class="eyebrow" data-i18n="honorsEyebrow">Honors</p>
+          <h2 data-i18n="honorsTitle">Honors & Awards</h2>
         </div>
         <div class="honor-list">
-          <span>Excellent Graduation Thesis</span>
-          <span>Third-class University Scholarship</span>
-          <span>Three Good Students in School</span>
-          <span>National College Students' Art Exhibition Performance Finals: First Prize</span>
-          <span>School Sports Meeting 200m Champion</span>
+          <span data-i18n="honor1">Excellent Graduation Thesis</span>
+          <span data-i18n="honor2">Third-class University Scholarship</span>
+          <span data-i18n="honor3">Three Good Students in School</span>
+          <span data-i18n="honor4">National College Students' Art Exhibition Performance Finals: First Prize</span>
+          <span data-i18n="honor5">School Sports Meeting 200m Champion</span>
         </div>
       </section>
 
       <section id="contact" class="section contact-section">
         <div>
-          <p class="eyebrow">Contact</p>
-          <h2>Open to conversations on computational imaging, photonics simulation, and physics-aware machine learning.</h2>
-          <p>
-            I am open to research collaboration, academic discussion, and opportunities related to
-            computational photonics, inverse problems, and AI for science.
-          </p>
+          <p class="eyebrow" data-i18n="contactEyebrow">Contact</p>
+          <h2 data-i18n="contactTitle">Open to conversations on computational imaging, photonics simulation, and physics-aware machine learning.</h2>
+          <p data-i18n="contactDesc">I am open to research collaboration, academic discussion, and opportunities related to computational photonics, inverse problems, and AI for science.</p>
         </div>
         <div class="contact-card">
           <a href="mailto:zhangxx12023@shanghaitech.edu.cn">zhangxx12023@shanghaitech.edu.cn</a>
           <a href="mailto:1254852538@qq.com">1254852538@qq.com</a>
           <a href="https://orcid.org/0009-0005-5991-2666" target="_blank" rel="noreferrer">ORCID: 0009-0005-5991-2666</a>
-          <p class="muted">Phone number is intentionally hidden on this public page.</p>
+          <p class="muted" data-i18n="phoneHidden">Phone number is intentionally hidden on this public page.</p>
         </div>
       </section>
     </main>
 
     <footer class="site-footer">
-      <p>© <span id="year"></span> Xuxiang Zhang. Built as a personal academic homepage.</p>
-      <a href="#top">Back to top</a>
+      <p><span>©</span> <span id="year"></span> <span data-i18n="footerText">Xuxiang Zhang. Built as a personal academic homepage.</span></p>
+      <a href="#top" data-i18n="backToTop">Back to top</a>
     </footer>
 
     <script src="script.js"></script>

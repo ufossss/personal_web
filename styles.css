@@ -320,11 +320,36 @@ h3 {
 }
 
 .publication-card {
+  display: grid;
+  grid-template-columns: minmax(220px, 34%) minmax(0, 1fr);
+  gap: 22px;
+  align-items: center;
   padding: 22px;
 }
 
 .publication-card.featured {
   border-left: 4px solid var(--accent);
+}
+
+.work-figure {
+  margin: 0;
+}
+
+.work-figure img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  object-position: center;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--surface-strong);
+}
+
+.patent-figure img {
+  aspect-ratio: 4 / 5;
+  object-fit: contain;
+  padding: 10px;
 }
 
 .publication-card a,
@@ -423,6 +448,7 @@ h3 {
 
   .hero-inner,
   .project-grid,
+  .publication-card,
   .split-section,
   .contact-section {
     grid-template-columns: 1fr;
